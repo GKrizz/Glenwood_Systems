@@ -1166,8 +1166,8 @@
 | --- | --- | --- | --- | --- |
 | **Day 554** | Nov 23, 2026 | Monday | | [View →](Week80/Day554-README.md) |
 | **Day 555** | Nov 24, 2026 | Tuesday | | [View →](Week80/Day555-README.md) |
-| **Day 556** | Nov 25, 2026 | Wednesday | | [View →](Week80/Day556-README.md) |
-| **Day 557** | Nov 26, 2026 | Thursday | | [View →](Week80/Day557-README.md) |
+| **Day 556** | Nov 25, 2026 | Wednesday | PQRS TAB not saving - FAG | [View →](Week80/Day556-README.md) |
+| **Day 557** | Nov 26, 2026 | Thursday | PQRS TAB not saving - FAG  | [View →](Week80/Day557-README.md) |
 | **Day 558** | Nov 27, 2026 | Friday | | [View →](Week80/Day558-README.md) |
 | **Day 559** | Nov 28, 2026 | Saturday | 🌴 **Leave** | – |
 | **Day 560** | Nov 29, 2026 | Sunday | 🌴 **Leave** | – |
