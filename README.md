@@ -1238,7 +1238,7 @@
 | **Day 590** | Dec 29, 2026 | Tuesday   |               | [View →](https://Week85/Day590-README.md?utm_source=chatgpt.com) |
 | **Day 591** | Dec 30, 2026 | Wednesday |               | [View →](https://Week85/Day591-README.md?utm_source=chatgpt.com) |
 | **Day 592** | Dec 31, 2026 | Thursday  |               | [View →](https://Week85/Day592-README.md?utm_source=chatgpt.com) |
-| **Day 593** | Jan 1, 2027  | Friday    |               | [View →](https://Week85/Day593-README.md?utm_source=chatgpt.com) |
+| **Day 593** | Jan 1, 2027  | Friday    |  🎉 **New Year – Holiday**             | [View →](https://Week85/Day593-README.md?utm_source=chatgpt.com) |
 | **Day 594** | Jan 2, 2027  | Saturday  | 🌴 **Leave**  | –                                                                |
 | **Day 595** | Jan 3, 2027  | Sunday    | 🌴 **Leave**  | –                                                                |
 
