@@ -1199,3 +1199,47 @@
 | **Day 572** | Dec 11, 2026 | Friday    |               | [View →](https://Week82/Day572-README.md?utm_source=chatgpt.com) |
 | **Day 573** | Dec 12, 2026 | Saturday  | 🌴 **Leave**  | –                                                                |
 | **Day 574** | Dec 13, 2026 | Sunday    | 🌴 **Leave**  | –                                                                |
+
+---
+
+## **📅 Week 83 Summary**
+
+| 📆 Day      | Date         | Day       | 🚀 Highlights | 📄 Link                                                          |
+| ----------- | ------------ | --------- | ------------- | ---------------------------------------------------------------- |
+| **Day 575** | Dec 14, 2026 | Monday    |               | [View →](https://Week83/Day575-README.md?utm_source=chatgpt.com) |
+| **Day 576** | Dec 15, 2026 | Tuesday   |               | [View →](https://Week83/Day576-README.md?utm_source=chatgpt.com) |
+| **Day 577** | Dec 16, 2026 | Wednesday |               | [View →](https://Week83/Day577-README.md?utm_source=chatgpt.com) |
+| **Day 578** | Dec 17, 2026 | Thursday  |               | [View →](https://Week83/Day578-README.md?utm_source=chatgpt.com) |
+| **Day 579** | Dec 18, 2026 | Friday    |               | [View →](https://Week83/Day579-README.md?utm_source=chatgpt.com) |
+| **Day 580** | Dec 19, 2026 | Saturday  | 🌴 **Leave**  | –                                                                |
+| **Day 581** | Dec 20, 2026 | Sunday    | 🌴 **Leave**  | –                                                                |
+
+---
+
+## **📅 Week 84 Summary**
+
+| 📆 Day      | Date         | Day       | 🚀 Highlights | 📄 Link                                                          |
+| ----------- | ------------ | --------- | ------------- | ---------------------------------------------------------------- |
+| **Day 582** | Dec 21, 2026 | Monday    |               | [View →](https://Week84/Day582-README.md?utm_source=chatgpt.com) |
+| **Day 583** | Dec 22, 2026 | Tuesday   |  React page - patient Communication             | [View →](https://Week84/Day583-README.md?utm_source=chatgpt.com) |
+| **Day 584** | Dec 23, 2026 | Wednesday | 🌴 **Took Leave**              | [View →](https://Week84/Day584-README.md?utm_source=chatgpt.com) |
+| **Day 585** | Dec 24, 2026 | Thursday  | 🌴 **Took Leave**              | [View →](https://Week84/Day585-README.md?utm_source=chatgpt.com) |
+| **Day 586** | Dec 25, 2026 | Friday    |  🎄 **Christmas Day**             | [View →](https://Week84/Day586-README.md?utm_source=chatgpt.com) |
+| **Day 587** | Dec 26, 2026 | Saturday  | 🌴 **Leave**  | –                                                                |
+| **Day 588** | Dec 27, 2026 | Sunday    | 🌴 **Leave**  | –                                                                |
+
+---
+
+## **📅 Week 85 Summary**
+
+| 📆 Day      | Date         | Day       | 🚀 Highlights | 📄 Link                                                          |
+| ----------- | ------------ | --------- | ------------- | ---------------------------------------------------------------- |
+| **Day 589** | Dec 28, 2026 | Monday    | React page - patient Communication <br> N+1 Query Optimization               | [View →](https://Week85/Day589-README.md?utm_source=chatgpt.com) |
+| **Day 590** | Dec 29, 2026 | Tuesday   |               | [View →](https://Week85/Day590-README.md?utm_source=chatgpt.com) |
+| **Day 591** | Dec 30, 2026 | Wednesday |               | [View →](https://Week85/Day591-README.md?utm_source=chatgpt.com) |
+| **Day 592** | Dec 31, 2026 | Thursday  |               | [View →](https://Week85/Day592-README.md?utm_source=chatgpt.com) |
+| **Day 593** | Jan 1, 2027  | Friday    |               | [View →](https://Week85/Day593-README.md?utm_source=chatgpt.com) |
+| **Day 594** | Jan 2, 2027  | Saturday  | 🌴 **Leave**  | –                                                                |
+| **Day 595** | Jan 3, 2027  | Sunday    | 🌴 **Leave**  | –                                                                |
+
+---
