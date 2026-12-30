@@ -1234,8 +1234,8 @@
 
 | 📆 Day      | Date         | Day       | 🚀 Highlights | 📄 Link                                                          |
 | ----------- | ------------ | --------- | ------------- | ---------------------------------------------------------------- |
-| **Day 589** | Dec 28, 2026 | Monday    | React page - patient Communication <br> N+1 Query Optimization               | [View →](https://Week85/Day589-README.md?utm_source=chatgpt.com) |
-| **Day 590** | Dec 29, 2026 | Tuesday   |               | [View →](https://Week85/Day590-README.md?utm_source=chatgpt.com) |
+| **Day 589** | Dec 28, 2026 | Monday    | React page - patient Communication <br> N+1 Query Optimization   (66)            | [View →](https://Week85/Day589-README.md?utm_source=chatgpt.com) |
+| **Day 590** | Dec 29, 2026 | Tuesday   | N+1 Query Optimization (145)              | [View →](https://Week85/Day590-README.md?utm_source=chatgpt.com) |
 | **Day 591** | Dec 30, 2026 | Wednesday |               | [View →](https://Week85/Day591-README.md?utm_source=chatgpt.com) |
 | **Day 592** | Dec 31, 2026 | Thursday  |               | [View →](https://Week85/Day592-README.md?utm_source=chatgpt.com) |
 | **Day 593** | Jan 1, 2027  | Friday    |  🎉 **New Year – Holiday**             | [View →](https://Week85/Day593-README.md?utm_source=chatgpt.com) |
